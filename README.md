@@ -23,7 +23,7 @@ backend.py — the LangGraph workflow, schemas, planning logic, research node, w
 app.py — the FastAPI server that serves the UI and streams execution results
 🚀 Quick Start
 1. Clone the repository
-git clone https://github.com/entbappy/AgentWriter-AI.git
+git clone https://github.com/omsribehera/AgentWriter-MultiAgent-AI/edit/main/README.md
 cd AgentWriter-AI
 2. Create and activate a virtual environment
 python -m venv .venv
